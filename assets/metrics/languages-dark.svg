@@ -2,29 +2,29 @@
   <title>Most used languages</title>
   <rect x="0.5" y="0.5" width="599" height="219" rx="12" fill="#15120F" stroke="#3A322A"/>
   <text x="24" y="36" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#EFE8DC">Most used languages</text>
-  <text x="576" y="36" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#B9AC9B">updated 2026-12-08</text>
+  <text x="576" y="36" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#B9AC9B">updated 2026-12-09</text>
   <text x="24" y="72" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#EFE8DC">Java</text>
-  <text x="284" y="72" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#B9AC9B">40.8%</text>
+  <text x="284" y="72" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#B9AC9B">34.4%</text>
   <rect x="24" y="82" width="260" height="6" rx="3" fill="#2B241E"/>
-  <rect x="24" y="82" width="106.1" height="6" rx="3" fill="#C9B497"/>
+  <rect x="24" y="82" width="89.4" height="6" rx="3" fill="#C9B497"/>
   <text x="24" y="120" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#EFE8DC">Python</text>
-  <text x="284" y="120" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#B9AC9B">25.6%</text>
+  <text x="284" y="120" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#B9AC9B">21.3%</text>
   <rect x="24" y="130" width="260" height="6" rx="3" fill="#2B241E"/>
-  <rect x="24" y="130" width="66.7" height="6" rx="3" fill="#C9B497"/>
-  <text x="24" y="168" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#EFE8DC">Kotlin</text>
-  <text x="284" y="168" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#B9AC9B">19.5%</text>
+  <rect x="24" y="130" width="55.5" height="6" rx="3" fill="#C9B497"/>
+  <text x="24" y="168" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#EFE8DC">TypeScript</text>
+  <text x="284" y="168" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#B9AC9B">16.3%</text>
   <rect x="24" y="178" width="260" height="6" rx="3" fill="#2B241E"/>
-  <rect x="24" y="178" width="50.8" height="6" rx="3" fill="#C9B497"/>
-  <text x="308" y="72" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#EFE8DC">PHP</text>
-  <text x="568" y="72" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#B9AC9B">12.8%</text>
+  <rect x="24" y="178" width="42.4" height="6" rx="3" fill="#C9B497"/>
+  <text x="308" y="72" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#EFE8DC">Kotlin</text>
+  <text x="568" y="72" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#B9AC9B">16.3%</text>
   <rect x="308" y="82" width="260" height="6" rx="3" fill="#2B241E"/>
-  <rect x="308" y="82" width="33.2" height="6" rx="3" fill="#C9B497"/>
-  <text x="308" y="120" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#EFE8DC">Dart</text>
-  <text x="568" y="120" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#B9AC9B">0.9%</text>
+  <rect x="308" y="82" width="42.3" height="6" rx="3" fill="#C9B497"/>
+  <text x="308" y="120" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#EFE8DC">PHP</text>
+  <text x="568" y="120" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#B9AC9B">10.6%</text>
   <rect x="308" y="130" width="260" height="6" rx="3" fill="#2B241E"/>
-  <rect x="308" y="130" width="3.0" height="6" rx="3" fill="#C9B497"/>
-  <text x="308" y="168" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#EFE8DC">C</text>
-  <text x="568" y="168" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#B9AC9B">0.4%</text>
+  <rect x="308" y="130" width="27.6" height="6" rx="3" fill="#C9B497"/>
+  <text x="308" y="168" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#EFE8DC">Dart</text>
+  <text x="568" y="168" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#B9AC9B">0.7%</text>
   <rect x="308" y="178" width="260" height="6" rx="3" fill="#2B241E"/>
   <rect x="308" y="178" width="3.0" height="6" rx="3" fill="#C9B497"/>
   <text x="24" y="204" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" fill="#B9AC9B">source bytes across owned and contributed public repos (markup and notebooks excluded)</text>
